@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pesummary
-  version: "1.8.1"
+  version: "1.8.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: fbb749e4041491e8e5abf2b5155e17ebb90177328ab054ab78d9012ed0cea83b
+  sha256: e89549fdfe072961f77aa1d977a8e365ce4b82e8eca5eb583eaa22bf3ca2cad5
   patches:
     - 0001-Remove-unneeded-requirements.patch
 
