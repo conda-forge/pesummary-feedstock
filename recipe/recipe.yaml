@@ -16,7 +16,7 @@ source:
 
 build:
   noarch: python
-  number: 0
+  number: 1
   python:
     entry_points:
       - summaryclassification = pesummary.cli.summaryclassification:main
@@ -53,12 +53,10 @@ requirements:
     - corner >=2.2.1
     - gwpy >=3.0.11
     - h5py
-    - python-ligo-lw <2.0.0
     - ligo-gracedb
     - matplotlib-base >=3.10.0,<3.11.0
     - numpy >=1.15.4,<2.4.0
     - pandas
-    - plotly
     - pygments
     - python >=${{ python_min }}
     - python-lal
